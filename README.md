@@ -42,7 +42,3 @@ install.packages(c("haven", "dplyr", "tidyr", "survival", "survminer",
 Ewing Marion Kauffman Foundation. (2013). *Kauffman Firm Survey: Logically imputed public-use microdata, baseline through seventh follow-up* [Data set]. https://www.kauffman.org/entrepreneurship/research/data-resources/
 
 The data are not redistributed here. Please follow the Kauffman Foundation's terms of use when downloading them.
-
-## License
-
-Code is released under the MIT License (see `LICENSE`). The paper text and figures are copyright Matthew Rippin; all rights reserved.
