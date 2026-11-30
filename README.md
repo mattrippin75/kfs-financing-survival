@@ -17,36 +17,31 @@ How are the source and amount of initial financing associated with the risk of p
 
 All analyses are unweighted and describe the KFS analytic sample, not the full U.S. population of new businesses. Results are associations, not causal effects. See the paper's Limitations section.
 
-## Repository contents
+## Files
 
-```
-code/      Analysis notebook (R kernel)
-data/      Place the KFS data file here (not included; see data/README.md)
-figures/   Kaplan-Meier figures produced by the notebook
-paper/     Final paper (PDF)
-docs/      KFS documentation
-```
+- `Rippin_KFS_Survival_Analysis.ipynb`: analysis notebook (R kernel)
+- `Rippin_Initial_Financing_Small_Business_Survival.pdf`: final paper
+- `kaplan_meier_equity.png`, `kaplan_meier_debt.png`: Kaplan-Meier figures produced by the notebook
+- `KFSmanual.pdf`: KFS documentation
 
 ## How to reproduce
 
-1. Download the data as described in [`data/README.md`](data/README.md).
-2. Install R (4.x) and the packages below.
-3. Open `code/Rippin_KFS_Survival_Analysis.ipynb` in Jupyter (with the R kernel, IRkernel) or convert it to an R script, and run all cells. The notebook reads `../data/Public_Use_LI_Wide.dta` and writes figures to `../figures/`.
+1. Download the KFS logically imputed public-use microdata (Stata format) from the Kauffman Foundation: https://www.kauffman.org/entrepreneurship/research/data-resources/
+2. Save `Public_Use_LI_Wide.dta` in the same folder as the notebook. The data file is not included in this repository.
+3. Install R (4.x) and the required packages:
 
 ```r
 install.packages(c("haven", "dplyr", "tidyr", "survival", "survminer",
                    "cmprsk", "broom", "ggplot2", "scales"))
 ```
 
+4. Open the notebook in Jupyter with the R kernel (IRkernel) and run all cells. The notebook reads `Public_Use_LI_Wide.dta` and saves the two figures to the same folder.
+
 ## Data
 
-Ewing Marion Kauffman Foundation. *Kauffman Firm Survey: Logically imputed public-use microdata, baseline through seventh follow-up* [Data set]. https://www.kauffman.org/entrepreneurship/research/data-resources/
+Ewing Marion Kauffman Foundation. (2013). *Kauffman Firm Survey: Logically imputed public-use microdata, baseline through seventh follow-up* [Data set]. https://www.kauffman.org/entrepreneurship/research/data-resources/
 
 The data are not redistributed here. Please follow the Kauffman Foundation's terms of use when downloading them.
-
-## Paper
-
-[`paper/Rippin_Initial_Financing_Small_Business_Survival.pdf`](paper/Rippin_Initial_Financing_Small_Business_Survival.pdf)
 
 ## License
 
